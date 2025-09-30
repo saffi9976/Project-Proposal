@@ -1,0 +1,13 @@
+Saffi Ahmad
+CPAN 212
+Job Posting App
+
+Database:
+https://www.kaggle.com/datasets/arshkon/linkedin-job-postings
+
+Features:
+- GET /jobs - View all jobs
+- GET /jobs/:id - View a single job
+- POST /jobs - Add a job
+- DELETE /jobs/:id - Delete a job
+- Filtering
