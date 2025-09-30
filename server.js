@@ -5,7 +5,7 @@ const port = 3000;
 app.use(express.json());
 
 app.get('/', (req, res) => {
-    res.send('JobBoard Express API is running...');
+    res.send('Job Express API is running');
 });
 
 app.get('/jobs', (req, res) => {
